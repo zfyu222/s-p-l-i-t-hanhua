@@ -1,0 +1,393 @@
+[
+  {
+    "region_id": "confirmed-3d0584c1d62bd780-2",
+    "path": "misc/chat ui template2.png",
+    "previous": [
+      335.872,
+      113.752,
+      498.688,
+      145.564
+    ],
+    "box": [
+      353,
+      112,
+      498,
+      149
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-3d0584c1d62bd780-3",
+    "path": "misc/chat ui template2.png",
+    "previous": [
+      514.048,
+      113.752,
+      613.376,
+      145.564
+    ],
+    "box": [
+      518,
+      112,
+      630,
+      149
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-3d0584c1d62bd780-4",
+    "path": "misc/chat ui template2.png",
+    "previous": [
+      642.048,
+      113.752,
+      719.872,
+      145.564
+    ],
+    "box": [
+      649,
+      112,
+      725,
+      151
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-19c3dff91669dd00-2",
+    "path": "misc/chat ui template3.png",
+    "previous": [
+      335.872,
+      113.752,
+      498.688,
+      145.564
+    ],
+    "box": [
+      353,
+      112,
+      498,
+      149
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-19c3dff91669dd00-3",
+    "path": "misc/chat ui template3.png",
+    "previous": [
+      514.048,
+      113.752,
+      613.376,
+      145.564
+    ],
+    "box": [
+      518,
+      112,
+      630,
+      149
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-19c3dff91669dd00-4",
+    "path": "misc/chat ui template3.png",
+    "previous": [
+      642.048,
+      113.752,
+      719.872,
+      145.564
+    ],
+    "box": [
+      649,
+      112,
+      725,
+      151
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-fbc417d0b5973b4c-0",
+    "path": "misc/command prompt ui3.png",
+    "previous": [
+      101.376,
+      64.588,
+      367.616,
+      98.328
+    ],
+    "box": [
+      98,
+      62,
+      374,
+      100
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-dc564b0463fe43e7-0",
+    "path": "misc/new message alert2.png",
+    "previous": [
+      96.083,
+      80.936,
+      219.089,
+      105.994
+    ],
+    "box": [
+      94,
+      79,
+      223,
+      110
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-c280ff60e113cddf-0",
+    "path": "textures/chat ui send button.png",
+    "previous": [
+      8.976,
+      12.992,
+      77.968,
+      43.008
+    ],
+    "box": [
+      7,
+      11,
+      80,
+      44
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-4d281c75516db606-2",
+    "path": "textures/chat ui template5.png",
+    "previous": [
+      335.872,
+      113.752,
+      498.688,
+      145.564
+    ],
+    "box": [
+      353,
+      112,
+      498,
+      149
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-4d281c75516db606-3",
+    "path": "textures/chat ui template5.png",
+    "previous": [
+      514.048,
+      113.752,
+      613.376,
+      145.564
+    ],
+    "box": [
+      518,
+      112,
+      630,
+      149
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-4d281c75516db606-4",
+    "path": "textures/chat ui template5.png",
+    "previous": [
+      642.048,
+      113.752,
+      719.872,
+      145.564
+    ],
+    "box": [
+      649,
+      112,
+      725,
+      151
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-db7b93e8b4c3679b-2",
+    "path": "textures/chat ui template6.png",
+    "previous": [
+      335.872,
+      113.752,
+      498.688,
+      145.564
+    ],
+    "box": [
+      353,
+      112,
+      498,
+      149
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-db7b93e8b4c3679b-3",
+    "path": "textures/chat ui template6.png",
+    "previous": [
+      514.048,
+      113.752,
+      613.376,
+      145.564
+    ],
+    "box": [
+      518,
+      112,
+      630,
+      149
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-db7b93e8b4c3679b-4",
+    "path": "textures/chat ui template6.png",
+    "previous": [
+      642.048,
+      113.752,
+      719.872,
+      145.564
+    ],
+    "box": [
+      649,
+      112,
+      725,
+      151
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-c3234f7730b5517c-2",
+    "path": "textures/chat ui template7.png",
+    "previous": [
+      335.872,
+      113.752,
+      498.688,
+      145.564
+    ],
+    "box": [
+      353,
+      112,
+      498,
+      149
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-c3234f7730b5517c-3",
+    "path": "textures/chat ui template7.png",
+    "previous": [
+      514.048,
+      113.752,
+      613.376,
+      145.564
+    ],
+    "box": [
+      518,
+      112,
+      630,
+      149
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-c3234f7730b5517c-4",
+    "path": "textures/chat ui template7.png",
+    "previous": [
+      642.048,
+      113.752,
+      719.872,
+      145.564
+    ],
+    "box": [
+      649,
+      112,
+      725,
+      151
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-a6effb45731a6429-2",
+    "path": "textures/chat ui template8.png",
+    "previous": [
+      335.872,
+      113.752,
+      498.688,
+      145.564
+    ],
+    "box": [
+      353,
+      112,
+      498,
+      149
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-a6effb45731a6429-3",
+    "path": "textures/chat ui template8.png",
+    "previous": [
+      514.048,
+      113.752,
+      613.376,
+      145.564
+    ],
+    "box": [
+      518,
+      112,
+      630,
+      149
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-a6effb45731a6429-4",
+    "path": "textures/chat ui template8.png",
+    "previous": [
+      642.048,
+      113.752,
+      719.872,
+      145.564
+    ],
+    "box": [
+      649,
+      112,
+      725,
+      151
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-ca38caf2584749e2-0",
+    "path": "textures/command prompt ui1.png",
+    "previous": [
+      101.376,
+      64.588,
+      367.616,
+      98.328
+    ],
+    "box": [
+      98,
+      62,
+      374,
+      100
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  },
+  {
+    "region_id": "confirmed-6f30e3bea17ba219-0",
+    "path": "textures/command prompt ui2.png",
+    "previous": [
+      101.376,
+      64.588,
+      367.616,
+      98.328
+    ],
+    "box": [
+      98,
+      62,
+      374,
+      100
+    ],
+    "reason": "Native-resolution visual review identified antialiased edges beyond the initial text bounds."
+  }
+]

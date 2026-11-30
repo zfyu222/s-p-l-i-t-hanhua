@@ -1,0 +1,5 @@
+/Game/
+/Analysis/
+/Dispatch/Files/
+/Dispatch/*.zip
+__pycache__/

@@ -1,0 +1,97 @@
+{
+  "script": "latin",
+  "negative_samples": 20,
+  "weak_samples": 10,
+  "images": {
+    "misc/chat ui template2.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "misc/chat ui template3.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "misc/command prompt ui3.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "misc/kesk os logo.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "misc/kordus interactive logo4 shine mask.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "misc/kordus interactive logo4.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "misc/login screen.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "misc/logo ratchet.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "misc/logo3.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "misc/warning ui.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "textures/all rights reserved white.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "textures/chat ui template5.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "textures/chat ui template6.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "textures/chat ui template7.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "textures/chat ui template8.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "textures/command prompt ui1.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "textures/command prompt ui2.png": {
+      "risks": [
+        "art"
+      ]
+    },
+    "textures/receipt8.png": {
+      "risks": [
+        "art"
+      ]
+    }
+  }
+}

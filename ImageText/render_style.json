@@ -1,0 +1,74 @@
+{
+  "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602": {
+    "ink": "light",
+    "ink_tolerance": 45,
+    "inpaint": "flat",
+    "erase_padding": 3
+  },
+  "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce": {
+    "ink": "light",
+    "ink_tolerance": 45,
+    "inpaint": "flat",
+    "erase_padding": 3
+  },
+  "fbc417d0b5973b4c46793b67294de9ad0a2fa2c34c3d6ab677cce615bfbd01ac": {
+    "ink": "light",
+    "ink_tolerance": 45,
+    "inpaint": "flat",
+    "erase_padding": 3
+  },
+  "3f904f4c57516a22d64d4bb20322301d75f839395728815e161add947fbd5813": {
+    "ink": "light",
+    "ink_tolerance": 45,
+    "inpaint": "flat",
+    "erase_padding": 3
+  },
+  "dc564b0463fe43e784a40c04e642e7f92e1814e620fd0a9d78dd87ace64491e1": {
+    "ink": "light",
+    "ink_tolerance": 45,
+    "inpaint": "flat",
+    "erase_padding": 3
+  },
+  "c280ff60e113cddfe1114113f46c21448ec1696d29fca4e41bbe3ebd096d40f1": {
+    "ink": "light",
+    "ink_tolerance": 45,
+    "inpaint": "flat",
+    "erase_padding": 3
+  },
+  "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722": {
+    "ink": "light",
+    "ink_tolerance": 45,
+    "inpaint": "flat",
+    "erase_padding": 3
+  },
+  "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf": {
+    "ink": "light",
+    "ink_tolerance": 45,
+    "inpaint": "flat",
+    "erase_padding": 3
+  },
+  "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec": {
+    "ink": "light",
+    "ink_tolerance": 45,
+    "inpaint": "flat",
+    "erase_padding": 3
+  },
+  "a6effb45731a64295c9520f5e4ddd3d7df50767ced1c976f70a5d56e23f4ee8a": {
+    "ink": "light",
+    "ink_tolerance": 45,
+    "inpaint": "flat",
+    "erase_padding": 3
+  },
+  "ca38caf2584749e2be80128f2705d9773af8be58cb6141c08229058aaafbdca5": {
+    "ink": "light",
+    "ink_tolerance": 45,
+    "inpaint": "flat",
+    "erase_padding": 3
+  },
+  "6f30e3bea17ba21980ecfdfbf66ba16671b49db7dd06595fe36290512d03a1e7": {
+    "ink": "light",
+    "ink_tolerance": 45,
+    "inpaint": "flat",
+    "erase_padding": 3
+  }
+}

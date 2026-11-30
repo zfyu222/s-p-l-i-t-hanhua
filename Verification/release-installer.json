@@ -1,0 +1,37 @@
+[
+  {
+    "case": "clean_install",
+    "exit_code": 0,
+    "target_sha256": "49d14de1e2d7ce10fcc46b4e17472ac5c22530ee803eb87afd7017c07865c7ea"
+  },
+  {
+    "case": "repeated_install",
+    "exit_code": 0,
+    "target_sha256": "49d14de1e2d7ce10fcc46b4e17472ac5c22530ee803eb87afd7017c07865c7ea"
+  },
+  {
+    "case": "uninstall",
+    "exit_code": 0,
+    "target_sha256": "2f5e7e3ec06e1e3eca3623e75df65de342dc39e21b886b59ba5d455bc752c9f6"
+  },
+  {
+    "case": "repeated_uninstall",
+    "exit_code": 0,
+    "target_sha256": "2f5e7e3ec06e1e3eca3623e75df65de342dc39e21b886b59ba5d455bc752c9f6"
+  },
+  {
+    "case": "upgrade_known_previous",
+    "exit_code": 0,
+    "target_sha256": "49d14de1e2d7ce10fcc46b4e17472ac5c22530ee803eb87afd7017c07865c7ea"
+  },
+  {
+    "case": "uninstall_after_upgrade",
+    "exit_code": 0,
+    "target_sha256": "2f5e7e3ec06e1e3eca3623e75df65de342dc39e21b886b59ba5d455bc752c9f6"
+  },
+  {
+    "case": "reject_corrupt_delta",
+    "exit_code": 1,
+    "target_sha256": "2f5e7e3ec06e1e3eca3623e75df65de342dc39e21b886b59ba5d455bc752c9f6"
+  }
+]

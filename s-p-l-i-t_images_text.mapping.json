@@ -1,0 +1,2781 @@
+{
+  "schema": 2,
+  "csv_sha256": "1e5f55883fd8641306fb5e026b8d690541b5c3a6b71852d7b1b1b1d6e61232c2",
+  "records": 42,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "6875c0e2c3decbe4d630ef0e52e9d4aabc27c2a3163bbc32d2b97022b660dbd1",
+      "region_id": "confirmed-6875c0e2c3decbe4-0",
+      "box": [
+        108.256,
+        650.045,
+        554.016,
+        683.495
+      ],
+      "sources": [
+        {
+          "path": "misc/camcorder ketas ui2.png",
+          "file_sha256": "7d841b61c19dd2ae7608f8b5479d65e414e59db414e5fb20cdc1fd706e708f60",
+          "image_id": "6875c0e2c3decbe4d630ef0e52e9d4aabc27c2a3163bbc32d2b97022b660dbd1",
+          "width": 1592,
+          "height": 1115,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/camcorder ketas ui2.png",
+            "imported_paths": [
+              "res://.godot/imported/camcorder ketas ui2.png-6e0417f728ff9e4a111f2404d4c76946.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已逐行核对录像说明和角落的索引标签。徽标、UID 和日期为画面标识。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\27.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "6875c0e2c3decbe4d630ef0e52e9d4aabc27c2a3163bbc32d2b97022b660dbd1",
+      "region_id": "confirmed-6875c0e2c3decbe4-1",
+      "box": [
+        108.256,
+        694.645,
+        837.392,
+        776.04
+      ],
+      "sources": [
+        {
+          "path": "misc/camcorder ketas ui2.png",
+          "file_sha256": "7d841b61c19dd2ae7608f8b5479d65e414e59db414e5fb20cdc1fd706e708f60",
+          "image_id": "6875c0e2c3decbe4d630ef0e52e9d4aabc27c2a3163bbc32d2b97022b660dbd1",
+          "width": 1592,
+          "height": 1115,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/camcorder ketas ui2.png",
+            "imported_paths": [
+              "res://.godot/imported/camcorder ketas ui2.png-6e0417f728ff9e4a111f2404d4c76946.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已逐行核对录像说明和角落的索引标签。徽标、UID 和日期为画面标识。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\27.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "6875c0e2c3decbe4d630ef0e52e9d4aabc27c2a3163bbc32d2b97022b660dbd1",
+      "region_id": "confirmed-6875c0e2c3decbe4-2",
+      "box": [
+        108.256,
+        875.275,
+        678.192,
+        909.84
+      ],
+      "sources": [
+        {
+          "path": "misc/camcorder ketas ui2.png",
+          "file_sha256": "7d841b61c19dd2ae7608f8b5479d65e414e59db414e5fb20cdc1fd706e708f60",
+          "image_id": "6875c0e2c3decbe4d630ef0e52e9d4aabc27c2a3163bbc32d2b97022b660dbd1",
+          "width": 1592,
+          "height": 1115,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/camcorder ketas ui2.png",
+            "imported_paths": [
+              "res://.godot/imported/camcorder ketas ui2.png-6e0417f728ff9e4a111f2404d4c76946.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已逐行核对录像说明和角落的索引标签。徽标、UID 和日期为画面标识。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\27.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "6875c0e2c3decbe4d630ef0e52e9d4aabc27c2a3163bbc32d2b97022b660dbd1",
+      "region_id": "confirmed-6875c0e2c3decbe4-3",
+      "box": [
+        109.848,
+        919.875,
+        617.696,
+        953.325
+      ],
+      "sources": [
+        {
+          "path": "misc/camcorder ketas ui2.png",
+          "file_sha256": "7d841b61c19dd2ae7608f8b5479d65e414e59db414e5fb20cdc1fd706e708f60",
+          "image_id": "6875c0e2c3decbe4d630ef0e52e9d4aabc27c2a3163bbc32d2b97022b660dbd1",
+          "width": 1592,
+          "height": 1115,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/camcorder ketas ui2.png",
+            "imported_paths": [
+              "res://.godot/imported/camcorder ketas ui2.png-6e0417f728ff9e4a111f2404d4c76946.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已逐行核对录像说明和角落的索引标签。徽标、UID 和日期为画面标识。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\27.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "6875c0e2c3decbe4d630ef0e52e9d4aabc27c2a3163bbc32d2b97022b660dbd1",
+      "region_id": "confirmed-6875c0e2c3decbe4-4",
+      "box": [
+        1337.28,
+        955.555,
+        1485.336,
+        978.97
+      ],
+      "sources": [
+        {
+          "path": "misc/camcorder ketas ui2.png",
+          "file_sha256": "7d841b61c19dd2ae7608f8b5479d65e414e59db414e5fb20cdc1fd706e708f60",
+          "image_id": "6875c0e2c3decbe4d630ef0e52e9d4aabc27c2a3163bbc32d2b97022b660dbd1",
+          "width": 1592,
+          "height": 1115,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/camcorder ketas ui2.png",
+            "imported_paths": [
+              "res://.godot/imported/camcorder ketas ui2.png-6e0417f728ff9e4a111f2404d4c76946.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已逐行核对录像说明和角落的索引标签。徽标、UID 和日期为画面标识。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\27.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+      "region_id": "confirmed-3d0584c1d62bd780-0",
+      "box": [
+        65.536,
+        113.752,
+        149.504,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "misc/chat ui template2.png",
+          "file_sha256": "9a52f6a80dca746e127ed008ae21a0f9977a4857e8dfcb1a999fe009327ef6a6",
+          "image_id": "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/chat ui template2.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template2.png-5187ae4a9177c5506f13018bd942a0c1.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\13.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+      "region_id": "confirmed-3d0584c1d62bd780-1",
+      "box": [
+        163.84,
+        113.752,
+        258.048,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "misc/chat ui template2.png",
+          "file_sha256": "9a52f6a80dca746e127ed008ae21a0f9977a4857e8dfcb1a999fe009327ef6a6",
+          "image_id": "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/chat ui template2.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template2.png-5187ae4a9177c5506f13018bd942a0c1.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\13.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+      "region_id": "confirmed-3d0584c1d62bd780-2",
+      "box": [
+        335.872,
+        113.752,
+        498.688,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "misc/chat ui template2.png",
+          "file_sha256": "9a52f6a80dca746e127ed008ae21a0f9977a4857e8dfcb1a999fe009327ef6a6",
+          "image_id": "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/chat ui template2.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template2.png-5187ae4a9177c5506f13018bd942a0c1.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\13.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+      "region_id": "confirmed-3d0584c1d62bd780-3",
+      "box": [
+        514.048,
+        113.752,
+        613.376,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "misc/chat ui template2.png",
+          "file_sha256": "9a52f6a80dca746e127ed008ae21a0f9977a4857e8dfcb1a999fe009327ef6a6",
+          "image_id": "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/chat ui template2.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template2.png-5187ae4a9177c5506f13018bd942a0c1.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\13.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+      "region_id": "confirmed-3d0584c1d62bd780-4",
+      "box": [
+        642.048,
+        113.752,
+        719.872,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "misc/chat ui template2.png",
+          "file_sha256": "9a52f6a80dca746e127ed008ae21a0f9977a4857e8dfcb1a999fe009327ef6a6",
+          "image_id": "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/chat ui template2.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template2.png-5187ae4a9177c5506f13018bd942a0c1.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\13.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+      "region_id": "confirmed-3d0584c1d62bd780-5",
+      "box": [
+        647.168,
+        819.4,
+        713.728,
+        851.212
+      ],
+      "sources": [
+        {
+          "path": "misc/chat ui template2.png",
+          "file_sha256": "9a52f6a80dca746e127ed008ae21a0f9977a4857e8dfcb1a999fe009327ef6a6",
+          "image_id": "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/chat ui template2.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template2.png-5187ae4a9177c5506f13018bd942a0c1.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\13.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+      "region_id": "confirmed-19c3dff91669dd00-0",
+      "box": [
+        65.536,
+        113.752,
+        149.504,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "misc/chat ui template3.png",
+          "file_sha256": "99589a476dafd3fb25a75f25a91a446e27f245a23ccf033492b7624c8320a103",
+          "image_id": "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/chat ui template3.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template3.png-fa2bd43bf11a977c3c2f3d770d0619d8.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\6.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+      "region_id": "confirmed-19c3dff91669dd00-1",
+      "box": [
+        163.84,
+        113.752,
+        258.048,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "misc/chat ui template3.png",
+          "file_sha256": "99589a476dafd3fb25a75f25a91a446e27f245a23ccf033492b7624c8320a103",
+          "image_id": "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/chat ui template3.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template3.png-fa2bd43bf11a977c3c2f3d770d0619d8.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\6.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+      "region_id": "confirmed-19c3dff91669dd00-2",
+      "box": [
+        335.872,
+        113.752,
+        498.688,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "misc/chat ui template3.png",
+          "file_sha256": "99589a476dafd3fb25a75f25a91a446e27f245a23ccf033492b7624c8320a103",
+          "image_id": "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/chat ui template3.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template3.png-fa2bd43bf11a977c3c2f3d770d0619d8.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\6.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+      "region_id": "confirmed-19c3dff91669dd00-3",
+      "box": [
+        514.048,
+        113.752,
+        613.376,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "misc/chat ui template3.png",
+          "file_sha256": "99589a476dafd3fb25a75f25a91a446e27f245a23ccf033492b7624c8320a103",
+          "image_id": "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/chat ui template3.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template3.png-fa2bd43bf11a977c3c2f3d770d0619d8.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\6.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+      "region_id": "confirmed-19c3dff91669dd00-4",
+      "box": [
+        642.048,
+        113.752,
+        719.872,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "misc/chat ui template3.png",
+          "file_sha256": "99589a476dafd3fb25a75f25a91a446e27f245a23ccf033492b7624c8320a103",
+          "image_id": "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/chat ui template3.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template3.png-fa2bd43bf11a977c3c2f3d770d0619d8.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\6.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+      "region_id": "confirmed-19c3dff91669dd00-5",
+      "box": [
+        647.168,
+        819.4,
+        713.728,
+        851.212
+      ],
+      "sources": [
+        {
+          "path": "misc/chat ui template3.png",
+          "file_sha256": "99589a476dafd3fb25a75f25a91a446e27f245a23ccf033492b7624c8320a103",
+          "image_id": "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/chat ui template3.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template3.png-fa2bd43bf11a977c3c2f3d770d0619d8.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\6.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "fbc417d0b5973b4c46793b67294de9ad0a2fa2c34c3d6ab677cce615bfbd01ac",
+      "region_id": "confirmed-fbc417d0b5973b4c-0",
+      "box": [
+        101.376,
+        64.588,
+        367.616,
+        98.328
+      ],
+      "sources": [
+        {
+          "path": "misc/command prompt ui3.png",
+          "file_sha256": "39192afad6c967559d497499d7a53b01c378409663daa40a3c9f876a3f6e7807",
+          "image_id": "fbc417d0b5973b4c46793b67294de9ad0a2fa2c34c3d6ab677cce615bfbd01ac",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/command prompt ui3.png",
+            "imported_paths": [
+              "res://.godot/imported/command prompt ui3.png-80e58f2b2e4790bc444d545a1b5d87f4.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已在窗口标题栏核对英文，框选文字并避开图标。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\60.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-0",
+      "box": [
+        24.19,
+        10.88,
+        107.83,
+        28.16
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-1",
+      "box": [
+        11.89,
+        35.84,
+        38.13,
+        50.88
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-2",
+      "box": [
+        43.05,
+        35.84,
+        72.16,
+        50.88
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-3",
+      "box": [
+        79.13,
+        35.84,
+        109.88,
+        51.84
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-4",
+      "box": [
+        118.9,
+        35.84,
+        173.02,
+        51.84
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-5",
+      "box": [
+        182.04,
+        35.84,
+        214.02,
+        51.84
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-6",
+      "box": [
+        223.04,
+        35.84,
+        252.15,
+        51.84
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-7",
+      "box": [
+        40.18,
+        70.08,
+        70.11,
+        86.08
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-8",
+      "box": [
+        259.12,
+        69.12,
+        300.94,
+        85.12
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-9",
+      "box": [
+        366.13,
+        102.08,
+        384.99,
+        117.12
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-10",
+      "box": [
+        180.81,
+        198.08,
+        236.16,
+        210.88
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-11",
+      "box": [
+        188.19,
+        232.0,
+        227.14,
+        246.08
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-12",
+      "box": [
+        25.01,
+        298.88,
+        52.07,
+        313.92
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+      "region_id": "confirmed-d6e7f52f858a893f-13",
+      "box": [
+        264.86,
+        298.88,
+        311.19,
+        314.88
+      ],
+      "sources": [
+        {
+          "path": "misc/follow on steam image.png",
+          "file_sha256": "42e4cf7954e4cf33a02c6d7c4eba44f86300ac098a105e2f4211a09e428d5bf3",
+          "image_id": "d6e7f52f858a893f51ed47f33af2705844c99e5ecd729285594fbcc2c0365d2f",
+          "width": 410,
+          "height": 320,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/follow on steam image.png",
+            "imported_paths": [
+              "res://.godot/imported/follow on steam image.png-3e249e9a285a2ed9421af793d39ab710.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "各控件字样已在浏览器截图上核对，URL 和作者姓名保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\49.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+      "region_id": "confirmed-4546926fb255df39-0",
+      "box": [
+        208.896,
+        309.444,
+        413.696,
+        335.472
+      ],
+      "sources": [
+        {
+          "path": "misc/login screen.png",
+          "file_sha256": "13dade378c91c5cdf6ebe8e3a6c72613bbcae40b13bfbe76745e91a7f8cdc3f3",
+          "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/login screen.png",
+            "imported_paths": [
+              "res://.godot/imported/login screen.png-efb5ce5d59ef64e0c2fb8aace0465f2e.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐项查看了登录框文字。保留 KeskOS 标志和静态账号。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\16.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+      "region_id": "confirmed-4546926fb255df39-1",
+      "box": [
+        220.16,
+        461.756,
+        486.4,
+        476.216
+      ],
+      "sources": [
+        {
+          "path": "misc/login screen.png",
+          "file_sha256": "13dade378c91c5cdf6ebe8e3a6c72613bbcae40b13bfbe76745e91a7f8cdc3f3",
+          "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/login screen.png",
+            "imported_paths": [
+              "res://.godot/imported/login screen.png-efb5ce5d59ef64e0c2fb8aace0465f2e.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐项查看了登录框文字。保留 KeskOS 标志和静态账号。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\16.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+      "region_id": "confirmed-4546926fb255df39-2",
+      "box": [
+        231.424,
+        512.848,
+        319.488,
+        531.164
+      ],
+      "sources": [
+        {
+          "path": "misc/login screen.png",
+          "file_sha256": "13dade378c91c5cdf6ebe8e3a6c72613bbcae40b13bfbe76745e91a7f8cdc3f3",
+          "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/login screen.png",
+            "imported_paths": [
+              "res://.godot/imported/login screen.png-efb5ce5d59ef64e0c2fb8aace0465f2e.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐项查看了登录框文字。保留 KeskOS 标志和静态账号。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\16.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+      "region_id": "confirmed-4546926fb255df39-3",
+      "box": [
+        231.424,
+        554.3,
+        311.296,
+        572.616
+      ],
+      "sources": [
+        {
+          "path": "misc/login screen.png",
+          "file_sha256": "13dade378c91c5cdf6ebe8e3a6c72613bbcae40b13bfbe76745e91a7f8cdc3f3",
+          "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/login screen.png",
+            "imported_paths": [
+              "res://.godot/imported/login screen.png-efb5ce5d59ef64e0c2fb8aace0465f2e.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐项查看了登录框文字。保留 KeskOS 标志和静态账号。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\16.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 28,
+      "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+      "region_id": "confirmed-4546926fb255df39-4",
+      "box": [
+        366.592,
+        607.32,
+        400.384,
+        624.672
+      ],
+      "sources": [
+        {
+          "path": "misc/login screen.png",
+          "file_sha256": "13dade378c91c5cdf6ebe8e3a6c72613bbcae40b13bfbe76745e91a7f8cdc3f3",
+          "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/login screen.png",
+            "imported_paths": [
+              "res://.godot/imported/login screen.png-efb5ce5d59ef64e0c2fb8aace0465f2e.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐项查看了登录框文字。保留 KeskOS 标志和静态账号。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\16.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+      "region_id": "confirmed-4546926fb255df39-5",
+      "box": [
+        467.968,
+        607.32,
+        524.288,
+        624.672
+      ],
+      "sources": [
+        {
+          "path": "misc/login screen.png",
+          "file_sha256": "13dade378c91c5cdf6ebe8e3a6c72613bbcae40b13bfbe76745e91a7f8cdc3f3",
+          "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/login screen.png",
+            "imported_paths": [
+              "res://.godot/imported/login screen.png-efb5ce5d59ef64e0c2fb8aace0465f2e.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐项查看了登录框文字。保留 KeskOS 标志和静态账号。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\16.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 30,
+      "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+      "region_id": "confirmed-4546926fb255df39-6",
+      "box": [
+        575.488,
+        607.32,
+        663.552,
+        624.672
+      ],
+      "sources": [
+        {
+          "path": "misc/login screen.png",
+          "file_sha256": "13dade378c91c5cdf6ebe8e3a6c72613bbcae40b13bfbe76745e91a7f8cdc3f3",
+          "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/login screen.png",
+            "imported_paths": [
+              "res://.godot/imported/login screen.png-efb5ce5d59ef64e0c2fb8aace0465f2e.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐项查看了登录框文字。保留 KeskOS 标志和静态账号。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\16.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 31,
+      "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+      "region_id": "confirmed-4546926fb255df39-7",
+      "box": [
+        695.296,
+        607.32,
+        783.36,
+        624.672
+      ],
+      "sources": [
+        {
+          "path": "misc/login screen.png",
+          "file_sha256": "13dade378c91c5cdf6ebe8e3a6c72613bbcae40b13bfbe76745e91a7f8cdc3f3",
+          "image_id": "4546926fb255df398d2fc28cf7a393891cc3fe3720756fabead023213aec4c4a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/login screen.png",
+            "imported_paths": [
+              "res://.godot/imported/login screen.png-efb5ce5d59ef64e0c2fb8aace0465f2e.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐项查看了登录框文字。保留 KeskOS 标志和静态账号。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\16.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 32,
+      "image_id": "925af6acef27086ea78a73b7778b8a88b818a61fc8379f874df61f00ef16ee03",
+      "region_id": "confirmed-925af6acef27086e-0",
+      "box": [
+        305.152,
+        516.096,
+        724.992,
+        542.208
+      ],
+      "sources": [
+        {
+          "path": "misc/mouse message2.png",
+          "file_sha256": "c0a6f422f098fb89123502d7729c4db44d71bb96ae5a23a9e831e8bc33003654",
+          "image_id": "925af6acef27086ea78a73b7778b8a88b818a61fc8379f874df61f00ef16ee03",
+          "width": 1024,
+          "height": 768,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/mouse message2.png",
+            "imported_paths": [
+              "res://.godot/imported/mouse message2.png-b073a676dbccd4e2e89c32281e98140e.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "鼠标图下方有一行游戏操作说明。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\66.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 33,
+      "image_id": "3f904f4c57516a22d64d4bb20322301d75f839395728815e161add947fbd5813",
+      "region_id": "confirmed-3f904f4c57516a22-0",
+      "box": [
+        96.083,
+        62.042,
+        222.053,
+        105.994
+      ],
+      "sources": [
+        {
+          "path": "misc/new message alert.png",
+          "file_sha256": "87692aafb0625d82452c5dfa3c3c5bbab407fa5ff95f423b6d1958764c58daaa",
+          "image_id": "3f904f4c57516a22d64d4bb20322301d75f839395728815e161add947fbd5813",
+          "width": 247,
+          "height": 134,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/new message alert.png",
+            "imported_paths": [
+              "res://.godot/imported/new message alert.png-bfd646f83b0ccea9af14589bf3f040e8.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "信封右侧两行通知可读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\62.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 34,
+      "image_id": "dc564b0463fe43e784a40c04e642e7f92e1814e620fd0a9d78dd87ace64491e1",
+      "region_id": "confirmed-dc564b0463fe43e7-0",
+      "box": [
+        96.083,
+        80.936,
+        219.089,
+        105.994
+      ],
+      "sources": [
+        {
+          "path": "misc/new message alert2.png",
+          "file_sha256": "1eb1db4e21788e59e31f381f42d465851264077f3b4b88bfd372ba8215e82528",
+          "image_id": "dc564b0463fe43e784a40c04e642e7f92e1814e620fd0a9d78dd87ace64491e1",
+          "width": 247,
+          "height": 134,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/new message alert2.png",
+            "imported_paths": [
+              "res://.godot/imported/new message alert2.png-4836b8f4df7d8ebc7f1ac0d5113f7c66.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "窗口内可见一条通知。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\69.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 35,
+      "image_id": "1664a2e2d56de33712b0c572444d6ecdb62ac2fd22c89e760352cd9ee3363cee",
+      "region_id": "confirmed-1664a2e2d56de337-0",
+      "box": [
+        468.992,
+        320.256,
+        549.888,
+        340.224
+      ],
+      "sources": [
+        {
+          "path": "misc/warning ui.png",
+          "file_sha256": "771bb2afaa70bd9a4d334d0c71501fa7f45efbff03a0fbdff6cda3d199ff886b",
+          "image_id": "1664a2e2d56de33712b0c572444d6ecdb62ac2fd22c89e760352cd9ee3363cee",
+          "width": 1024,
+          "height": 768,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/warning ui.png",
+            "imported_paths": [
+              "res://.godot/imported/warning ui.png-f0a9498ea8f2189392246195a1c634f5.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "启动告警上可辨认标题、自伤提示及闪光提示。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\61.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 36,
+      "image_id": "1664a2e2d56de33712b0c572444d6ecdb62ac2fd22c89e760352cd9ee3363cee",
+      "region_id": "confirmed-1664a2e2d56de337-1",
+      "box": [
+        278.528,
+        361.728,
+        737.28,
+        384.0
+      ],
+      "sources": [
+        {
+          "path": "misc/warning ui.png",
+          "file_sha256": "771bb2afaa70bd9a4d334d0c71501fa7f45efbff03a0fbdff6cda3d199ff886b",
+          "image_id": "1664a2e2d56de33712b0c572444d6ecdb62ac2fd22c89e760352cd9ee3363cee",
+          "width": 1024,
+          "height": 768,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/warning ui.png",
+            "imported_paths": [
+              "res://.godot/imported/warning ui.png-f0a9498ea8f2189392246195a1c634f5.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "启动告警上可辨认标题、自伤提示及闪光提示。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\61.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 37,
+      "image_id": "1664a2e2d56de33712b0c572444d6ecdb62ac2fd22c89e760352cd9ee3363cee",
+      "region_id": "confirmed-1664a2e2d56de337-2",
+      "box": [
+        221.184,
+        404.736,
+        799.744,
+        452.352
+      ],
+      "sources": [
+        {
+          "path": "misc/warning ui.png",
+          "file_sha256": "771bb2afaa70bd9a4d334d0c71501fa7f45efbff03a0fbdff6cda3d199ff886b",
+          "image_id": "1664a2e2d56de33712b0c572444d6ecdb62ac2fd22c89e760352cd9ee3363cee",
+          "width": 1024,
+          "height": 768,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://misc/warning ui.png",
+            "imported_paths": [
+              "res://.godot/imported/warning ui.png-f0a9498ea8f2189392246195a1c634f5.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "启动告警上可辨认标题、自伤提示及闪光提示。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\61.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 38,
+      "image_id": "204274fd752f1d2337b635195ea15cfed242175c106674c9c18fc532f6bd36a0",
+      "region_id": "confirmed-204274fd752f1d23-0",
+      "box": [
+        125.296,
+        335.82,
+        314.004,
+        390.632
+      ],
+      "sources": [
+        {
+          "path": "models/drill props1/drill props1_cig pack1.png",
+          "file_sha256": "dbab29c8e8251c298b9c09c25cd1ce71e276c24847f3ef542c8818ecdc2ac1d3",
+          "image_id": "204274fd752f1d2337b635195ea15cfed242175c106674c9c18fc532f6bd36a0",
+          "width": 764,
+          "height": 772,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://models/drill props1/drill props1_cig pack1.png",
+            "imported_paths": [
+              "res://.godot/imported/drill props1_cig pack1.png-acdd333fa9f0dbcc2189685333564d1b.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "烟盒正反两面警示可读，细小网址和旋转小字待另核。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\8.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 38,
+      "image_id": "204274fd752f1d2337b635195ea15cfed242175c106674c9c18fc532f6bd36a0",
+      "region_id": "confirmed-204274fd752f1d23-1",
+      "box": [
+        456.872,
+        206.896,
+        641.76,
+        268.656
+      ],
+      "sources": [
+        {
+          "path": "models/drill props1/drill props1_cig pack1.png",
+          "file_sha256": "dbab29c8e8251c298b9c09c25cd1ce71e276c24847f3ef542c8818ecdc2ac1d3",
+          "image_id": "204274fd752f1d2337b635195ea15cfed242175c106674c9c18fc532f6bd36a0",
+          "width": 764,
+          "height": 772,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://models/drill props1/drill props1_cig pack1.png",
+            "imported_paths": [
+              "res://.godot/imported/drill props1_cig pack1.png-acdd333fa9f0dbcc2189685333564d1b.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "烟盒正反两面警示可读，细小网址和旋转小字待另核。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\8.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 39,
+      "image_id": "204274fd752f1d2337b635195ea15cfed242175c106674c9c18fc532f6bd36a0",
+      "region_id": "confirmed-204274fd752f1d23-2",
+      "box": [
+        592.1,
+        547.348,
+        692.184,
+        568.964
+      ],
+      "sources": [
+        {
+          "path": "models/drill props1/drill props1_cig pack1.png",
+          "file_sha256": "dbab29c8e8251c298b9c09c25cd1ce71e276c24847f3ef542c8818ecdc2ac1d3",
+          "image_id": "204274fd752f1d2337b635195ea15cfed242175c106674c9c18fc532f6bd36a0",
+          "width": 764,
+          "height": 772,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://models/drill props1/drill props1_cig pack1.png",
+            "imported_paths": [
+              "res://.godot/imported/drill props1_cig pack1.png-acdd333fa9f0dbcc2189685333564d1b.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "烟盒正反两面警示可读，细小网址和旋转小字待另核。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\8.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 40,
+      "image_id": "75963c760f0383248b4f3f7bf079ce5b7ca458439e88ce67e899844eecbaac3f",
+      "region_id": "confirmed-75963c760f038324-0",
+      "box": [
+        23.552,
+        274.432,
+        139.264,
+        291.84
+      ],
+      "sources": [
+        {
+          "path": "models/facility exterior2/facility exterior2_concrete wall painted platform4.png",
+          "file_sha256": "a3642c33a80eb9f7d1a82a3d343345d294320caf142a4d09394d1d75d8d9a0ae",
+          "image_id": "75963c760f0383248b4f3f7bf079ce5b7ca458439e88ce67e899844eecbaac3f",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://models/facility exterior2/facility exterior2_concrete wall painted platform4.png",
+            "imported_paths": [
+              "res://.godot/imported/facility exterior2_concrete wall painted platform4.png-aa3037103d2f94adbb965f28007b8bbb.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大墙面，可读到区号、歧管和入口三行，保留上方品牌和条码。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\30.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 41,
+      "image_id": "75963c760f0383248b4f3f7bf079ce5b7ca458439e88ce67e899844eecbaac3f",
+      "region_id": "confirmed-75963c760f038324-1",
+      "box": [
+        23.552,
+        292.864,
+        181.248,
+        310.272
+      ],
+      "sources": [
+        {
+          "path": "models/facility exterior2/facility exterior2_concrete wall painted platform4.png",
+          "file_sha256": "a3642c33a80eb9f7d1a82a3d343345d294320caf142a4d09394d1d75d8d9a0ae",
+          "image_id": "75963c760f0383248b4f3f7bf079ce5b7ca458439e88ce67e899844eecbaac3f",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://models/facility exterior2/facility exterior2_concrete wall painted platform4.png",
+            "imported_paths": [
+              "res://.godot/imported/facility exterior2_concrete wall painted platform4.png-aa3037103d2f94adbb965f28007b8bbb.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大墙面，可读到区号、歧管和入口三行，保留上方品牌和条码。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\30.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 42,
+      "image_id": "75963c760f0383248b4f3f7bf079ce5b7ca458439e88ce67e899844eecbaac3f",
+      "region_id": "confirmed-75963c760f038324-2",
+      "box": [
+        23.552,
+        311.296,
+        212.992,
+        327.68
+      ],
+      "sources": [
+        {
+          "path": "models/facility exterior2/facility exterior2_concrete wall painted platform4.png",
+          "file_sha256": "a3642c33a80eb9f7d1a82a3d343345d294320caf142a4d09394d1d75d8d9a0ae",
+          "image_id": "75963c760f0383248b4f3f7bf079ce5b7ca458439e88ce67e899844eecbaac3f",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://models/facility exterior2/facility exterior2_concrete wall painted platform4.png",
+            "imported_paths": [
+              "res://.godot/imported/facility exterior2_concrete wall painted platform4.png-aa3037103d2f94adbb965f28007b8bbb.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大墙面，可读到区号、歧管和入口三行，保留上方品牌和条码。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\30.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "c280ff60e113cddfe1114113f46c21448ec1696d29fca4e41bbe3ebd096d40f1",
+      "region_id": "confirmed-c280ff60e113cddf-0",
+      "box": [
+        8.976,
+        12.992,
+        77.968,
+        43.008
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui send button.png",
+          "file_sha256": "e2a27ef8d79f35324b19ae61c85e677581d31b3f057d3984629e4ed0ffd93dff",
+          "image_id": "c280ff60e113cddfe1114113f46c21448ec1696d29fca4e41bbe3ebd096d40f1",
+          "width": 88,
+          "height": 56,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui send button.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui send button.png-d24ae7bff8db6ce59eacc423e08794ac.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "按钮内只有 SEND 字样，框选时保留白色边框。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\68.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+      "region_id": "confirmed-4d281c75516db606-0",
+      "box": [
+        65.536,
+        113.752,
+        149.504,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template5.png",
+          "file_sha256": "ac6404f59fb257d17fc203625b276cb4ec235f9d7fa8210feb1eae54dbac4fe5",
+          "image_id": "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template5.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template5.png-e87aa0e7d228fee9604a7ec4336e4796.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\20.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+      "region_id": "confirmed-4d281c75516db606-1",
+      "box": [
+        163.84,
+        113.752,
+        258.048,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template5.png",
+          "file_sha256": "ac6404f59fb257d17fc203625b276cb4ec235f9d7fa8210feb1eae54dbac4fe5",
+          "image_id": "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template5.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template5.png-e87aa0e7d228fee9604a7ec4336e4796.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\20.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+      "region_id": "confirmed-4d281c75516db606-2",
+      "box": [
+        335.872,
+        113.752,
+        498.688,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template5.png",
+          "file_sha256": "ac6404f59fb257d17fc203625b276cb4ec235f9d7fa8210feb1eae54dbac4fe5",
+          "image_id": "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template5.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template5.png-e87aa0e7d228fee9604a7ec4336e4796.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\20.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+      "region_id": "confirmed-4d281c75516db606-3",
+      "box": [
+        514.048,
+        113.752,
+        613.376,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template5.png",
+          "file_sha256": "ac6404f59fb257d17fc203625b276cb4ec235f9d7fa8210feb1eae54dbac4fe5",
+          "image_id": "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template5.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template5.png-e87aa0e7d228fee9604a7ec4336e4796.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\20.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+      "region_id": "confirmed-4d281c75516db606-4",
+      "box": [
+        642.048,
+        113.752,
+        719.872,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template5.png",
+          "file_sha256": "ac6404f59fb257d17fc203625b276cb4ec235f9d7fa8210feb1eae54dbac4fe5",
+          "image_id": "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template5.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template5.png-e87aa0e7d228fee9604a7ec4336e4796.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\20.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+      "region_id": "confirmed-4d281c75516db606-5",
+      "box": [
+        647.168,
+        819.4,
+        713.728,
+        851.212
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template5.png",
+          "file_sha256": "ac6404f59fb257d17fc203625b276cb4ec235f9d7fa8210feb1eae54dbac4fe5",
+          "image_id": "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template5.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template5.png-e87aa0e7d228fee9604a7ec4336e4796.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\20.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf",
+      "region_id": "confirmed-db7b93e8b4c3679b-0",
+      "box": [
+        65.536,
+        113.752,
+        149.504,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template6.png",
+          "file_sha256": "6993091b0bddce866240714b1f720772d57b5721336a8f86e543a8f817b931cc",
+          "image_id": "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template6.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template6.png-4d9774a28698ede0e32b455f8980d213.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\51.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf",
+      "region_id": "confirmed-db7b93e8b4c3679b-1",
+      "box": [
+        163.84,
+        113.752,
+        258.048,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template6.png",
+          "file_sha256": "6993091b0bddce866240714b1f720772d57b5721336a8f86e543a8f817b931cc",
+          "image_id": "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template6.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template6.png-4d9774a28698ede0e32b455f8980d213.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\51.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf",
+      "region_id": "confirmed-db7b93e8b4c3679b-2",
+      "box": [
+        335.872,
+        113.752,
+        498.688,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template6.png",
+          "file_sha256": "6993091b0bddce866240714b1f720772d57b5721336a8f86e543a8f817b931cc",
+          "image_id": "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template6.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template6.png-4d9774a28698ede0e32b455f8980d213.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\51.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf",
+      "region_id": "confirmed-db7b93e8b4c3679b-3",
+      "box": [
+        514.048,
+        113.752,
+        613.376,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template6.png",
+          "file_sha256": "6993091b0bddce866240714b1f720772d57b5721336a8f86e543a8f817b931cc",
+          "image_id": "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template6.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template6.png-4d9774a28698ede0e32b455f8980d213.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\51.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf",
+      "region_id": "confirmed-db7b93e8b4c3679b-4",
+      "box": [
+        642.048,
+        113.752,
+        719.872,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template6.png",
+          "file_sha256": "6993091b0bddce866240714b1f720772d57b5721336a8f86e543a8f817b931cc",
+          "image_id": "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template6.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template6.png-4d9774a28698ede0e32b455f8980d213.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\51.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf",
+      "region_id": "confirmed-db7b93e8b4c3679b-5",
+      "box": [
+        647.168,
+        819.4,
+        713.728,
+        851.212
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template6.png",
+          "file_sha256": "6993091b0bddce866240714b1f720772d57b5721336a8f86e543a8f817b931cc",
+          "image_id": "db7b93e8b4c3679bf46ec26e9a6eefdd69035ba8d02d20fdcbd14d64573b9cdf",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template6.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template6.png-4d9774a28698ede0e32b455f8980d213.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\51.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec",
+      "region_id": "confirmed-c3234f7730b5517c-0",
+      "box": [
+        65.536,
+        113.752,
+        149.504,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template7.png",
+          "file_sha256": "1c437b81fbcd4ec9058c71b6477225bbb0b035352a56a4419bb7264dd228382e",
+          "image_id": "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template7.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template7.png-adbdec9f974e7219fb7c4b7ee565f585.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\44.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec",
+      "region_id": "confirmed-c3234f7730b5517c-1",
+      "box": [
+        163.84,
+        113.752,
+        258.048,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template7.png",
+          "file_sha256": "1c437b81fbcd4ec9058c71b6477225bbb0b035352a56a4419bb7264dd228382e",
+          "image_id": "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template7.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template7.png-adbdec9f974e7219fb7c4b7ee565f585.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\44.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec",
+      "region_id": "confirmed-c3234f7730b5517c-2",
+      "box": [
+        335.872,
+        113.752,
+        498.688,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template7.png",
+          "file_sha256": "1c437b81fbcd4ec9058c71b6477225bbb0b035352a56a4419bb7264dd228382e",
+          "image_id": "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template7.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template7.png-adbdec9f974e7219fb7c4b7ee565f585.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\44.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec",
+      "region_id": "confirmed-c3234f7730b5517c-3",
+      "box": [
+        514.048,
+        113.752,
+        613.376,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template7.png",
+          "file_sha256": "1c437b81fbcd4ec9058c71b6477225bbb0b035352a56a4419bb7264dd228382e",
+          "image_id": "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template7.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template7.png-adbdec9f974e7219fb7c4b7ee565f585.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\44.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec",
+      "region_id": "confirmed-c3234f7730b5517c-4",
+      "box": [
+        642.048,
+        113.752,
+        719.872,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template7.png",
+          "file_sha256": "1c437b81fbcd4ec9058c71b6477225bbb0b035352a56a4419bb7264dd228382e",
+          "image_id": "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template7.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template7.png-adbdec9f974e7219fb7c4b7ee565f585.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\44.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec",
+      "region_id": "confirmed-c3234f7730b5517c-5",
+      "box": [
+        647.168,
+        819.4,
+        713.728,
+        851.212
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template7.png",
+          "file_sha256": "1c437b81fbcd4ec9058c71b6477225bbb0b035352a56a4419bb7264dd228382e",
+          "image_id": "c3234f7730b5517c54e8a9830d7a1a316a59a7c3bdb67e814f564943861c5bec",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template7.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template7.png-adbdec9f974e7219fb7c4b7ee565f585.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\44.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "a6effb45731a64295c9520f5e4ddd3d7df50767ced1c976f70a5d56e23f4ee8a",
+      "region_id": "confirmed-a6effb45731a6429-0",
+      "box": [
+        65.536,
+        113.752,
+        149.504,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template8.png",
+          "file_sha256": "f1afcff78555876d7081dee5ba60d18c86ca4d18cb1d7510963bb1fb76f80e12",
+          "image_id": "a6effb45731a64295c9520f5e4ddd3d7df50767ced1c976f70a5d56e23f4ee8a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template8.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template8.png-0121e151a8919c2e08f8613b0ada063d.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\37.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "a6effb45731a64295c9520f5e4ddd3d7df50767ced1c976f70a5d56e23f4ee8a",
+      "region_id": "confirmed-a6effb45731a6429-1",
+      "box": [
+        163.84,
+        113.752,
+        258.048,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template8.png",
+          "file_sha256": "f1afcff78555876d7081dee5ba60d18c86ca4d18cb1d7510963bb1fb76f80e12",
+          "image_id": "a6effb45731a64295c9520f5e4ddd3d7df50767ced1c976f70a5d56e23f4ee8a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template8.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template8.png-0121e151a8919c2e08f8613b0ada063d.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\37.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "a6effb45731a64295c9520f5e4ddd3d7df50767ced1c976f70a5d56e23f4ee8a",
+      "region_id": "confirmed-a6effb45731a6429-2",
+      "box": [
+        335.872,
+        113.752,
+        498.688,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template8.png",
+          "file_sha256": "f1afcff78555876d7081dee5ba60d18c86ca4d18cb1d7510963bb1fb76f80e12",
+          "image_id": "a6effb45731a64295c9520f5e4ddd3d7df50767ced1c976f70a5d56e23f4ee8a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template8.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template8.png-0121e151a8919c2e08f8613b0ada063d.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\37.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "a6effb45731a64295c9520f5e4ddd3d7df50767ced1c976f70a5d56e23f4ee8a",
+      "region_id": "confirmed-a6effb45731a6429-3",
+      "box": [
+        514.048,
+        113.752,
+        613.376,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template8.png",
+          "file_sha256": "f1afcff78555876d7081dee5ba60d18c86ca4d18cb1d7510963bb1fb76f80e12",
+          "image_id": "a6effb45731a64295c9520f5e4ddd3d7df50767ced1c976f70a5d56e23f4ee8a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template8.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template8.png-0121e151a8919c2e08f8613b0ada063d.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\37.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "a6effb45731a64295c9520f5e4ddd3d7df50767ced1c976f70a5d56e23f4ee8a",
+      "region_id": "confirmed-a6effb45731a6429-4",
+      "box": [
+        642.048,
+        113.752,
+        719.872,
+        145.564
+      ],
+      "sources": [
+        {
+          "path": "textures/chat ui template8.png",
+          "file_sha256": "f1afcff78555876d7081dee5ba60d18c86ca4d18cb1d7510963bb1fb76f80e12",
+          "image_id": "a6effb45731a64295c9520f5e4ddd3d7df50767ced1c976f70a5d56e23f4ee8a",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/chat ui template8.png",
+            "imported_paths": [
+              "res://.godot/imported/chat ui template8.png-0121e151a8919c2e08f8613b0ada063d.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已看图确认 IRC 顶部菜单及可见发送键。品牌、缩写和频道号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\37.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "ca38caf2584749e2be80128f2705d9773af8be58cb6141c08229058aaafbdca5",
+      "region_id": "confirmed-ca38caf2584749e2-0",
+      "box": [
+        101.376,
+        64.588,
+        367.616,
+        98.328
+      ],
+      "sources": [
+        {
+          "path": "textures/command prompt ui1.png",
+          "file_sha256": "57f7495495d77b3cab68079e51d808d390af0ce6f6e47611d3e79cc95d373d52",
+          "image_id": "ca38caf2584749e2be80128f2705d9773af8be58cb6141c08229058aaafbdca5",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/command prompt ui1.png",
+            "imported_paths": [
+              "res://.godot/imported/command prompt ui1.png-6c3d97c403959763f17e1e56b3f1bfbb.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已在窗口标题栏核对英文，框选文字并避开图标。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\45.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "6f30e3bea17ba21980ecfdfbf66ba16671b49db7dd06595fe36290512d03a1e7",
+      "region_id": "confirmed-6f30e3bea17ba219-0",
+      "box": [
+        101.376,
+        64.588,
+        367.616,
+        98.328
+      ],
+      "sources": [
+        {
+          "path": "textures/command prompt ui2.png",
+          "file_sha256": "97d4c1f3b1e2c47f87c98aa6ab752103a0c73139600112791aa0c2f62290228b",
+          "image_id": "6f30e3bea17ba21980ecfdfbf66ba16671b49db7dd06595fe36290512d03a1e7",
+          "width": 1024,
+          "height": 964,
+          "provenance": {
+            "engine": "Godot 4.4.1",
+            "resource": "res://textures/command prompt ui2.png",
+            "imported_paths": [
+              "res://.godot/imported/command prompt ui2.png-bb88020643f312454fd9419cf45c829e.s3tc.ctex"
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "已在窗口标题栏核对英文，框选文字并避开图标。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9c54a0a28132c0c8d7154710389f7309a34b293ed8c0d220f8602c28903b5a85\\29.png",
+        "package_hash": "3be8814a0ae86321e6bdf04f49c05fbea943974a2c2f700f3df4fdc03909d846"
+      }
+    }
+  ],
+  "scan_hash": "4c83e69a4403358b47d2a1438873246c40d3c7bc9b24e69267d5c89c68ca8b80",
+  "plan_hash": "ef5d5335b728072ec72a20ff181caeb435ea20e4f9c012fb924758823204f777",
+  "unresolved_image_ids": [
+    "0579455190800789570a2d71b83a09e92462d3834fed9f30e72d64e005dbb7f9",
+    "092c948fb66bb5d24ac21e80e2b22b35d1669b089cb0dd77e24cd7e57f3b87c2",
+    "0d68dabd620d35f71799faaa51e5d6c16142071002cea276f6f8882feab0fc14",
+    "124937c6f139e7ad9ac894e07945bbe0dd308433c5c96386e04625b93f891161",
+    "173c6098cfe5e64ab6af758dfa7d21433a455599e46ef4fd317aa9a65df8a990",
+    "19c3dff91669dd00b8a045f264bea4365394200112f9197d90336cc3485e87ce",
+    "1b093c3801c1384e600d4e3faee567089642a5abd3c53d76d93bc058e081cb59",
+    "204274fd752f1d2337b635195ea15cfed242175c106674c9c18fc532f6bd36a0",
+    "26da0e5cdbd0c6e8c9c3c52694882077145e66efef0e48a1f6882928361f764b",
+    "330c95b1546d157239f01d628d4eb216f51cc028100b6e4bf0c66a8d50f5ff5a",
+    "38a1b2e77b129faa176e9dd6e471e6a06089d033b25cf8471b0cb015e3c6cbc5",
+    "3d0584c1d62bd7807b4dcadbe52ce980fb4faab3e3fceca7165472f32852f602",
+    "4b3bc86693b6e5fd0632a2740fcc85095f940883cdcb3f0cfe4df21be6753cdf",
+    "4d281c75516db6064ed6d6db2e8af451e228e310815b6f2c3b9378caef969722",
+    "52400e82ba8435e361753fc346eeeedd886d9d9b6145ac6cf8da2a9c8bbd8ddc",
+    "528c036c3a1b03569d336462318bedccebcf500e89e8424b39d2dd85e9239ff8",
+    "5f5c08a540611812d7a1847c669222f1bb49aed6af5add603a4926a4280df109",
+    "6bbb1b6a143554adbd3610cd2c6a431277b13b6ef8e0d149766eb9ab8b3945de",
+    "6eeaef7e301c6f0c35449befd16cfdaf367e5242f760872077c65d4cdfb68d1d",
+    "74c42fdd7be715a220888a4197be86624de7e679a48cb3d98e87f973736c8797",
+    "79469e104309df71f425f69a63ca4a57aa0fee16e948949ad9187c800d367d0f",
+    "7d03958e93d3c20f95cf0e2139131c46845bdf245a55d159e0683a0a71368286",
+    "8c332fcca90c7a9e2c3b547d5506dc36be7fd703480e5458bdd9dfd81af9f436",
+    "906460892b427187ee859157278ed744ebc2a03ea2da8401c6da85faeee58858",
+    "9e2f36d4fba3dd04fae1fdbe4b107d994d50a9b27d17d42f0b95948edcf7e7d3",
+    "9e88747be69a3c157da871ef23346e705d51b73f5ecf09c82faebeb063764432",
+    "a335d79f46fc3526926af9b5fc2dcb6a8b367d737e1576b8d765f85024d8d9e7",
+    "aed45bf703822559638a26a4b59b51a76c77c5a9b2d533b6a56f6e2a7b08e794",
+    "b142864db865dcc8d2b81611841779f0cf1fb8f7343bfcef70117157eacbd218",
+    "b1a654c2787fdc0ea19945d99fda3b972f567398e4797c8c89af37af7a59616d",
+    "b1b1c8a1a7800a0feabe854d66c7fa817ddda9c65178ae78e7bf8032bb56a970",
+    "bc9fd3432527f675ab554955e782fe0a03746de9a8a451331ded9d9f81372bf3",
+    "c1f4e3bf030aa162e2114f6baa073b71f2c85623bda340921721af39b6aa1792",
+    "c6d6175c3b9a8d4153261e9c6861d4ce9519da79e36781ea2d4f745f356dc3c1",
+    "d038080683a8788c987d6a530815d92452e35f3896a61b70fb47c6e958682f44",
+    "d5cd98799f2e6e628ecaaf9e5b4a89766e3dc2865ce571496b53b64b20e7b82d",
+    "e54d5e8f8b8552155522b0ea1d95759b4f19172eab15ea9dc9a62cd1ac3d9208",
+    "eab20e0173790e7994a948975818f0a56bcda9846fd5416aabef2c56c6a17240"
+  ],
+  "scope": "visually_confirmed_subset",
+  "human_approval": false
+}

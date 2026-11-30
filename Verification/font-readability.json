@@ -1,0 +1,53 @@
+{
+  "scope": "isolated engine render and scene launch smoke",
+  "resolution": [
+    1024,
+    768
+  ],
+  "frame": 163,
+  "font_weight": 650,
+  "oversampling": 2.0,
+  "scene_checks": [
+    {
+      "case": "menu",
+      "exit": 0,
+      "errors": []
+    },
+    {
+      "case": "startup",
+      "exit": 0,
+      "errors": []
+    },
+    {
+      "case": "main",
+      "exit": 0,
+      "errors": []
+    },
+    {
+      "case": "forest",
+      "exit": 0,
+      "errors": []
+    },
+    {
+      "case": "post",
+      "exit": 0,
+      "errors": []
+    }
+  ],
+  "pixels_at_luma_65_or_above": {
+    "before": {
+      "start": 98,
+      "continue": 36,
+      "options": 88,
+      "exit": 71
+    },
+    "after": {
+      "start": 201,
+      "continue": 225,
+      "options": 217,
+      "exit": 222
+    }
+  },
+  "comparison_sha256": "1a05494ec36bff7e8d327e2b5d1178b5cc57b1635652aa7b9e4c488b1d15ef0b",
+  "payload_sha256": "49d14de1e2d7ce10fcc46b4e17472ac5c22530ee803eb87afd7017c07865c7ea"
+}
